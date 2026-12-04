@@ -15,3 +15,6 @@ outro exemplo na aula foi o keylogger, ele coleta todo o tipo de informação di
 e por último, o ransomware, ele captura todos os dados do alvo e exige pagamento para liberar os arquivos, um exemplo de ransomware é o WannaCry.
 
 todos eles são para coleta de dados dos alvos, e tudo isso chega ao alvo através da engenharia social.
+
+
+durante a aula, foram criados um ransomware de encriptação de dados e desencriptação de dados conforme as imagens na pasta imagens/
