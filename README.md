@@ -17,4 +17,4 @@ e por último, o ransomware, ele captura todos os dados do alvo e exige pagament
 todos eles são para coleta de dados dos alvos, e tudo isso chega ao alvo através da engenharia social.
 
 
-durante a aula, foram criados um ransomware de encriptação de dados e desencriptação de dados conforme as imagens na pasta imagens/
+durante a aula, foram criados um ransomware de encriptação de dados e desencriptação de dados e também o uso de um keylogger, conforme as imagens na pasta imagens/
